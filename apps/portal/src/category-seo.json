@@ -1,0 +1,50 @@
+{
+  "arcade": {
+    "title": "Free Arcade Games Online, No Download | google4games",
+    "description": "Play free arcade games like Snake, Pac-Man and Space Invaders in your browser on google4games. Instant play, no download and no account."
+  },
+  "puzzle": {
+    "title": "Free Puzzle Games Online, No Download | google4games",
+    "description": "Play free puzzle games online at google4games, including Tetris, 2048 and Conway's Gardener. Instant browser play with no download and no account."
+  },
+  "strategy": {
+    "title": "Free Strategy Games Online, No Download | google4games",
+    "description": "Play free strategy games like Chess, Checkers and Tower Defense in your browser on google4games. Instant play, no download and no account."
+  },
+  "simulation": {
+    "title": "Free Simulation Games Online, No Download | google4games",
+    "description": "Play free simulation games like Lemonade Stand, Startup Simulator and Tide Pool on google4games. Browser play, no download, no account."
+  },
+  "racing": {
+    "title": "Free Racing Games Online — Play Racing Games | Game Portal",
+    "description": "Racing and runner games — endless runners, drift challenges. Test your reflexes."
+  },
+  "action": {
+    "title": "Free Action Games Online — Play Action Games | Game Portal",
+    "description": "Action platformer games — jump, dodge, collect coins. Classic side-scrolling fun."
+  },
+  "word": {
+    "title": "Free Word Games Online, No Download | google4games",
+    "description": "Play free word games like Wordle straight in your browser on google4games. Instant play, no download and no account needed."
+  },
+  "card": {
+    "title": "Free Card Games Online — Play Card Games | Game Portal",
+    "description": "Card games — Solitaire, Blackjack, Memory Match, Poker. Classic card entertainment."
+  },
+  "idle": {
+    "title": "Free Idle Games Online — Play Idle Games | Game Portal",
+    "description": "Idle and incremental games — Cookie Clicker, Idle Farm. Progress even while away."
+  },
+  "trivia": {
+    "title": "Free Trivia Games Online — Play Trivia Games | Game Portal",
+    "description": "Trivia and reflex games — test your knowledge and reaction time."
+  },
+  "adventure": {
+    "title": "Free Adventure Games Online — Play Adventure Games | Game Portal",
+    "description": "Text adventure and RPG games — branching stories, combat, exploration."
+  },
+  "experimental": {
+    "title": "Free Experimental Games Online — Play Experimental Games | Game Portal",
+    "description": "27 unique experimental games — game theory, physics simulations, biology, cryptography. Games that teach you something."
+  }
+}

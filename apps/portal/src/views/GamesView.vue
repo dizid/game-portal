@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue'
+import { ref, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useHead } from '@unhead/vue'
+import categorySeo from '../category-seo.json'
 import { useGamesStore } from '../stores/games'
 import GameCard from '../components/GameCard.vue'
 import type { GameCategory } from '@game-portal/types'
@@ -16,6 +17,8 @@ const routeCategory = computed<GameCategory | null>(() => {
 })
 
 const selectedCategory = ref<GameCategory | null>(routeCategory.value)
+// Vue reuses this view between category URLs, so follow the route
+watch(routeCategory, (category) => { selectedCategory.value = category })
 const sidebarOpen = ref(false)
 
 interface CategoryItem {
@@ -50,22 +53,6 @@ const pageTitle = computed(() => {
   return cat ? `${cat.icon} ${cat.label} Games` : 'Games'
 })
 
-// Category descriptions for SEO
-const categoryDescriptions: Record<string, string> = {
-  arcade: 'Classic arcade games — Snake, Pac-Man, Space Invaders, and more. Fast-paced action, no download required.',
-  puzzle: 'Brain-teasing puzzle games — Tetris, 2048, Sudoku, Minesweeper. Challenge your mind, play free.',
-  strategy: 'Strategic thinking games — Chess, Tower Defense, game theory simulations. Plan, execute, win.',
-  simulation: 'Business and ecosystem simulations — Lemonade Stand, Startup Sim, tide pool ecosystems.',
-  racing: 'Racing and runner games — endless runners, drift challenges. Test your reflexes.',
-  action: 'Action platformer games — jump, dodge, collect coins. Classic side-scrolling fun.',
-  word: 'Word games — Wordle, Hangman, Typing Speed, Word Search. Sharpen your vocabulary.',
-  card: 'Card games — Solitaire, Blackjack, Memory Match, Poker. Classic card entertainment.',
-  idle: 'Idle and incremental games — Cookie Clicker, Idle Farm. Progress even while away.',
-  trivia: 'Trivia and reflex games — test your knowledge and reaction time.',
-  adventure: 'Text adventure and RPG games — branching stories, combat, exploration.',
-  experimental: '27 unique experimental games — game theory, physics simulations, biology, cryptography. Games that teach you something.',
-}
-
 // SEO: dynamic head based on selected category
 useHead(computed(() => {
   const cat = selectedCategory.value
@@ -97,12 +84,14 @@ useHead(computed(() => {
   }
   const catItem = categoryItems.find(c => c.id === cat)
   const label = catItem?.label ?? cat
-  const desc = categoryDescriptions[cat] ?? `Free ${label} browser games. No download required.`
+  const seo = categorySeo[cat as keyof typeof categorySeo]
+  const desc = seo?.description ?? `Free ${label} browser games. No download required.`
   return {
-    title: `Free ${label} Games Online — Play ${label} Games | Game Portal`,
+    title: seo?.title ?? `Free ${label} Games | Game Portal`,
     meta: [
       { name: 'description', content: desc },
-      { property: 'og:title', content: `Free ${label} Games | Game Portal` },
+      { property: 'og:title', content: seo?.title ?? `Free ${label} Games | Game Portal` },
+      { property: 'og:url', content: `https://google4games.com/games/${cat}` },
       { property: 'og:description', content: desc },
     ],
     link: [{ rel: 'canonical', href: `https://google4games.com/games/${cat}` }],

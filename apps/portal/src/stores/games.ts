@@ -61,7 +61,7 @@ const INITIAL_GAMES: GameMeta[] = [
   g('poker-hands-001', 'poker-hands', 'Poker Hands', '5-card draw poker. Discard and draw to make the best hand!', 'card', 'light', ['casino', 'cards', 'poker'], 2, 15, ['strategist', 'champion']),
 
   // ── Trivia ──
-  g('trivia-001', 'trivia', 'Trivia', '10 questions, 15 seconds each. How much do you know?', 'trivia', 'micro', ['knowledge', 'quiz', 'timed'], 2, 10, ['snacker', 'pioneer'], false, true),
+  g('trivia-001', 'trivia-quiz', 'Trivia', '10 questions, 15 seconds each. How much do you know?', 'trivia', 'micro', ['knowledge', 'quiz', 'timed'], 2, 10, ['snacker', 'pioneer'], false, true),
   g('reaction-timer-001', 'reaction-timer', 'Reaction Timer', 'Wait for green, then tap as FAST as you can! Best of 5 rounds.', 'trivia', 'micro', ['reaction', 'speed', 'reflexes'], 1, 3, ['snacker', 'champion']),
   g('color-mixing-001', 'color-mixing', 'Color Mixing', 'Mix RGB colors to match the target. How close can you get?', 'experimental', 'micro', ['colors', 'creative', 'matching'], 2, 10, ['pioneer', 'snacker']),
 

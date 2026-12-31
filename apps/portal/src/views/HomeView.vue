@@ -14,12 +14,13 @@ const personaStore = usePersonaStore()
 useHead({
   title: 'Game Portal — Free Browser Games That Reward Thinking',
   meta: [
-    { name: 'description', content: '80+ free browser games — classic arcade, puzzles, strategy, and unique game theory simulations. No download, no account. Play instantly.' },
+    { name: 'description', content: 'Play 80+ free browser games instantly — no download, no account. Puzzle, arcade, strategy, game theory simulations, and more.' },
     { property: 'og:title', content: 'Game Portal — Free Browser Games That Reward Thinking' },
     { property: 'og:description', content: '80+ free browser games including game theory simulations, physics puzzles, and classic arcade. No download, no account.' },
     { property: 'og:type', content: 'website' },
     { name: 'twitter:card', content: 'summary_large_image' },
   ],
+  link: [{ rel: 'canonical', href: 'https://google4games.com/' }],
   script: [
     {
       type: 'application/ld+json',

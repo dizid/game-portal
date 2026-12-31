@@ -243,7 +243,7 @@ const RATINGS: GameRating[] = [
   // ── TRIVIA ─────────────────────────────────────────────────────────────────
 
   // Trivia: knowledge recall with 15s pressure; question pool determines quality
-  r('trivia',          5, 5, 4, 5, 2, 8,  'Timer pressure works; replayability depends entirely on pool depth'),
+  r('trivia-quiz',     5, 5, 4, 5, 2, 8,  'Timer pressure works; replayability depends entirely on pool depth'),
 
   // Reaction Timer: laser focus on one mechanic; three seconds and you are done
   r('reaction-timer',  4, 5, 1, 4, 3, 9,  'Measures reaction time accurately — that is the entire game'),

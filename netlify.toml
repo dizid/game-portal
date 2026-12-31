@@ -2,23 +2,9 @@
   command = "npm run build"
   publish = "apps/portal/dist"
 
-# Game iframe files — serve directly, don't redirect to SPA
-[[redirects]]
-  from = "/games/*/index.html"
-  to = "/games/:splat/index.html"
-  status = 200
-
-[[redirects]]
-  from = "/games/*/assets/*"
-  to = "/games/:splat/assets/:splat"
-  status = 200
-
-# SPA fallback for Vue Router — force=true needed because /games/ dir exists
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-  force = true
+# Redirects and rewrites live in apps/portal/public/_redirects (per-page rules are
+# added at build time by scripts/prerender-seo.mjs). A forced catch-all here would
+# also swallow robots.txt, sitemap.xml and the JS bundles.
 
 # Cache game assets aggressively
 [[headers]]

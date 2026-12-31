@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /challenge/
+Disallow: /onboarding
+
+Sitemap: https://google4games.com/sitemap.xml

@@ -297,7 +297,7 @@ function draw(): void {
   ctx.fillRect(0, 0, W, H)
 
   // Draw grid
-  for (let r = 0; r < GRID; r++) {
+  for (let r = 0; r < grid.length; r++) {
     for (let c = 0; c < GRID; c++) {
       const x = OFFSET_X + c * CELL
       const y = OFFSET_Y + r * CELL

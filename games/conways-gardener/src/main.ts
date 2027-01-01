@@ -388,6 +388,7 @@ function updateSeedsDisplay(): void {
 // ── Render ────────────────────────────────────────────────────────────────────
 
 function draw(): void {
+  if (!grid.length) return // no level loaded yet (start screen)
   const w = canvas.width
   const h = canvas.height
   const cs = cellSize

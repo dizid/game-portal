@@ -50,6 +50,12 @@ const router = createRouter({
       component: () => import('../views/ChallengeView.vue'),
       props: true,
     },
+    // Unknown URLs used to render an empty page
+    {
+      path: '/:pathMatch(.*)*',
+      name: 'not-found',
+      component: () => import('../views/NotFoundView.vue'),
+    },
   ],
 })
 

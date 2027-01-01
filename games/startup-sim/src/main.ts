@@ -320,7 +320,7 @@ function advanceMonth(): void {
       state.users += f.userBoost
       state.completedFeatures++
       addLog(`Feature "${f.name}" launched! +${f.userBoost} users`)
-      audio.powerup()
+      audio.levelUp()
       return false
     }
     return true

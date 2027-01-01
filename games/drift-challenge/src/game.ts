@@ -135,6 +135,8 @@ export class DriftChallengeGame {
   }
 
   private computeTrack(): void {
+    // Narrower track on small screens, otherwise the inner radius goes negative
+    this.trackWidth = Math.min(80, Math.floor(Math.min(this.canvasW, this.canvasH) * 0.22))
     const margin = Math.min(this.canvasW, this.canvasH) * 0.08
     this.trackCX = this.canvasW / 2
     this.trackCY = this.canvasH / 2

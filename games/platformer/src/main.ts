@@ -386,7 +386,7 @@ function mainLoop(): void {
       highScore = snap.score
       saveHighScore(highScore)
     }
-    audio.blip()
+    audio.levelUp()
   }
 
   // State transitions for audio

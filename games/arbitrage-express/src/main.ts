@@ -624,7 +624,7 @@ function drawSellTab(y: number) {
     ctx.fillText(GOOD_EMOJIS[item.good], gx + 81, gy + 28)
     ctx.fillStyle = GOOD_COLORS[item.good]
     ctx.font = 'bold 11px monospace'
-    ctx.fillText(`${item.name} ${item.good}`, gx + 81, gy + 44)
+    ctx.fillText(item.good, gx + 81, gy + 44)
     ctx.fillStyle = '#e2e8f0'
     ctx.font = '10px monospace'
     ctx.fillText(`${item.qty} units @ $${good.price}`, gx + 81, gy + 60)

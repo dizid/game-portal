@@ -620,7 +620,7 @@ function draw(): void {
   }
 
   // Draw cells
-  for (let r = 0; r < ROWS; r++) {
+  for (let r = 0; r < workingGrid.length; r++) {
     for (let c = 0; c < COLS; c++) {
       const x = OFFSET_X + c * CELL
       const y = OFFSET_Y + r * CELL

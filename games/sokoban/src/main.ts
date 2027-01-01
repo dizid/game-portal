@@ -335,7 +335,7 @@ function doMove(dr: number, dc: number): void {
   if (!result.moved) return
 
   if (result.pushed) {
-    audio.blip()
+    audio.push()
     try { navigator.vibrate(10) } catch {}
   } else {
     // Soft step (no sound to avoid noise)
@@ -349,7 +349,7 @@ function doMove(dr: number, dc: number): void {
       highScore = score
       saveHighScore(highScore)
     }
-    audio.levelUp()
+    audio.complete()
     try { navigator.vibrate([30, 20, 60]) } catch {}
   }
 

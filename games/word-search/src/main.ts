@@ -81,18 +81,18 @@ const PLACEMENTS: WordPlacement[][] = [
     { word:'LION', r:5,  c:0,  dr:1, dc:1 },
     { word:'BEAR', r:7,  c:6,  dr:0, dc:1 },
     { word:'WOLF', r:9,  c:1,  dr:0, dc:1 },
-    { word:'DEER', r:10, c:7,  dr:1, dc:0 },
+    { word:'DEER', r:8, c:7, dr:1, dc:0 },
   ],
   // Countries
   [
     { word:'FRANCE', r:0, c:0,  dr:0, dc:1 },
     { word:'SPAIN',  r:2, c:4,  dr:0, dc:1 },
     { word:'JAPAN',  r:4, c:0,  dr:1, dc:0 },
-    { word:'BRAZIL', r:1, c:6,  dr:1, dc:0 },
+    { word:'BRAZIL', r:1, c:3, dr:1, dc:0 },
     { word:'EGYPT',  r:7, c:2,  dr:0, dc:1 },
     { word:'INDIA',  r:5, c:7,  dr:1, dc:1 },
     { word:'CHILE',  r:9, c:0,  dr:0, dc:1 },
-    { word:'KENYA',  r:8, c:7,  dr:1, dc:0 },
+    { word:'KENYA', r:7, c:7, dr:1, dc:0 },
   ],
   // Food
   [
@@ -101,9 +101,9 @@ const PLACEMENTS: WordPlacement[][] = [
     { word:'BREAD', r:4, c:0,  dr:1, dc:1 },
     { word:'SALAD', r:1, c:7,  dr:0, dc:1 },
     { word:'STEAK', r:6, c:4,  dr:0, dc:1 },
-    { word:'SUSHI', r:3, c:7,  dr:1, dc:0 },
-    { word:'TACOS', r:8, c:0,  dr:0, dc:1 },
-    { word:'CURRY', r:9, c:7,  dr:1, dc:0 },
+    { word:'SUSHI', r:3, c:9, dr:1, dc:0 },
+    { word:'TACOS', r:9, c:0, dr:0, dc:1 },
+    { word:'CURRY', r:7, c:7, dr:1, dc:0 },
   ],
   // Space
   [
@@ -112,9 +112,9 @@ const PLACEMENTS: WordPlacement[][] = [
     { word:'MARS',  r:4, c:1,  dr:1, dc:0 },
     { word:'EARTH', r:1, c:3,  dr:1, dc:1 },
     { word:'VENUS', r:0, c:7,  dr:0, dc:1 },
-    { word:'ORBIT', r:7, c:0,  dr:0, dc:1 },
+    { word:'ORBIT', r:8, c:0, dr:0, dc:1 },
     { word:'COMET', r:6, c:7,  dr:1, dc:0 },
-    { word:'PLUTO', r:9, c:5,  dr:0, dc:1 },
+    { word:'PLUTO', r:11, c:5, dr:0, dc:1 },
   ],
   // Sports
   [
@@ -123,8 +123,8 @@ const PLACEMENTS: WordPlacement[][] = [
     { word:'RUGBY',  r:4, c:0, dr:1, dc:0 },
     { word:'TENNIS', r:1, c:4, dr:0, dc:1 },
     { word:'BOXING', r:3, c:6, dr:1, dc:0 },
-    { word:'SOCCER', r:7, c:0, dr:0, dc:1 },
-    { word:'HOCKEY', r:6, c:6, dr:1, dc:0 },
+    { word:'SOCCER', r:10, c:0, dr:0, dc:1 },
+    { word:'HOCKEY', r:3, c:5, dr:1, dc:0 },
     { word:'SKIING', r:9, c:4, dr:0, dc:1 },
   ],
 ]
@@ -246,6 +246,7 @@ function updateHUD(): void {
 // ── Drawing ────────────────────────────────────────────────────────────────────
 
 function draw(): void {
+  if (!currentGrid.length) return // no puzzle loaded yet
   const cs = cellSize
   ctx2d.clearRect(0, 0, canvas.width, canvas.height)
 
